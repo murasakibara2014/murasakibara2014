@@ -1,16 +1,14 @@
-## Hi there 👋
+# Привет! Я аналитик данных 👋
 
-<!--
-**murasakibara2014/murasakibara2014** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Меня зовут Елена, и я специализируюсь на анализе данных с использованием Python (pandas, matplotlib, seaborn) и SQL (PostgreSQL).
 
-Here are some ideas to get you started:
+**Мой стек:**
+Python, SQL, PostgreSQL, Jupyter, Pandas, Seaborn, Matplotlib.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Мои проекты:**
+- [Анализ продаж кафе (очистка данных и SQL)](ссылка)
+- [Анализ продаж и запасов розничного магазина (Feature Engineering)](ссылка)
+- [Анализ e-commerce Olist (реляционная БД, сложный SQL, визуализация)](ссылка)
+
+**Контакты:**
+Telegram: @elpnmrv | Gmail: elpnmrv@gmail.com
