@@ -6,9 +6,9 @@
 Python, SQL, PostgreSQL, Jupyter, Pandas, Seaborn, Matplotlib.
 
 **Мои проекты:**
-- [Анализ продаж кафе (очистка данных и SQL)](ссылка)
-- [Анализ продаж и запасов розничного магазина (Feature Engineering)](ссылка)
-- [Анализ e-commerce Olist (реляционная БД, сложный SQL, визуализация)](ссылка)
+- [Анализ продаж кафе (очистка данных и SQL)](https://github.com/murasakibara2014/cafe_sales_analysis)
+- [Анализ продаж и запасов розничного магазина (Feature Engineering)](https://github.com/murasakibara2014/retail_inventory_analysis)
+- [Анализ e-commerce Olist (реляционная БД, сложный SQL, визуализация)](https://github.com/murasakibara2014/olist_ecommerce_analysis)
 
 **Контакты:**
 Telegram: @elpnmrv | Gmail: elpnmrv@gmail.com
